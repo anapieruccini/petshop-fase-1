@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Cama macia para gatos</title>
+  <desc id="descricao">Ilustração de uma cama redonda lilás com uma almofada clara.</desc>
+  <rect width="640" height="420" fill="#fff3f7"/>
+  <ellipse cx="320" cy="344" rx="205" ry="32" fill="#e6ccd7"/>
+  <ellipse cx="320" cy="268" rx="205" ry="92" fill="#8867ad" stroke="#5d4679" stroke-width="10"/>
+  <ellipse cx="320" cy="245" rx="153" ry="59" fill="#e8dff3" stroke="#b49dcc" stroke-width="8"/>
+  <path d="M260 235 Q320 205 380 235 Q347 270 320 278 Q293 270 260 235Z" fill="#ffffff"/>
+  <circle cx="278" cy="232" r="10" fill="#8867ad"/>
+  <circle cx="306" cy="216" r="10" fill="#8867ad"/>
+  <circle cx="334" cy="216" r="10" fill="#8867ad"/>
+  <circle cx="362" cy="232" r="10" fill="#8867ad"/>
+</svg>

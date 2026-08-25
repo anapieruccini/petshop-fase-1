@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Ração para gatos castrados</title>
+  <desc id="descricao">Ilustração de um pacote azul de ração seca para gatos castrados.</desc>
+  <rect width="640" height="420" fill="#eef6ff"/>
+  <ellipse cx="320" cy="365" rx="145" ry="22" fill="#cbdbea"/>
+  <path d="M220 60 L420 60 L442 356 L198 356 Z" fill="#367fb5" stroke="#20527a" stroke-width="9"/>
+  <rect x="220" y="86" width="200" height="47" fill="#f1c6de"/>
+  <text x="320" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#563450">GATOS CASTRADOS</text>
+  <circle cx="320" cy="230" r="78" fill="#ffffff"/>
+  <path d="M265 210 L276 158 L310 190 Q320 184 330 190 L364 158 L375 210 L360 273 Q320 298 280 273Z" fill="#8b8f98"/>
+  <circle cx="296" cy="228" r="8" fill="#274b36"/>
+  <circle cx="344" cy="228" r="8" fill="#274b36"/>
+  <path d="M312 250 L320 256 L328 250" fill="none" stroke="#353535" stroke-width="5" stroke-linecap="round"/>
+  <path d="M285 252 L235 244 M285 263 L235 271 M355 252 L405 244 M355 263 L405 271" stroke="#5b5b5b" stroke-width="4"/>
+</svg>

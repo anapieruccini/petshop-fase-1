@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Shampoo neutro para pets</title>
+  <desc id="descricao">Ilustração de um frasco verde de shampoo neutro para cães e gatos.</desc>
+  <rect width="640" height="420" fill="#f2fff9"/>
+  <ellipse cx="320" cy="365" rx="126" ry="22" fill="#cce8da"/>
+  <rect x="280" y="48" width="80" height="52" rx="10" fill="#385f50"/>
+  <path d="M250 92 Q320 72 390 92 L414 340 Q320 370 226 340 Z" fill="#62b98e" stroke="#397658" stroke-width="9"/>
+  <rect x="244" y="150" width="152" height="120" rx="18" fill="#ffffff"/>
+  <text x="320" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#397658">SHAMPOO</text>
+  <text x="320" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#397658">NEUTRO</text>
+  <path d="M294 244 Q320 218 346 244 Q330 269 320 273 Q310 269 294 244Z" fill="#8dcfb0"/>
+  <circle cx="305" cy="239" r="6" fill="#397658"/>
+  <circle cx="320" cy="230" r="6" fill="#397658"/>
+  <circle cx="335" cy="239" r="6" fill="#397658"/>
+</svg>

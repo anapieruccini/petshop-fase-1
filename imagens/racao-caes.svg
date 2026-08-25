@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Ração para cães adultos</title>
+  <desc id="descricao">Ilustração de um pacote verde de ração seca para cães adultos.</desc>
+  <rect width="640" height="420" fill="#f1faef"/>
+  <ellipse cx="320" cy="365" rx="145" ry="22" fill="#cfe2ca"/>
+  <path d="M220 60 L420 60 L442 356 L198 356 Z" fill="#3b965a" stroke="#24673a" stroke-width="9"/>
+  <rect x="220" y="86" width="200" height="47" fill="#f6d56b"/>
+  <text x="320" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#214e2d">CÃES ADULTOS</text>
+  <circle cx="320" cy="230" r="78" fill="#ffffff"/>
+  <path d="M270 213 Q320 155 370 213 L360 275 Q320 300 280 275 Z" fill="#bd7c45"/>
+  <path d="M278 210 L248 175 Q250 237 285 244Z" fill="#8d5630"/>
+  <path d="M362 210 L392 175 Q390 237 355 244Z" fill="#8d5630"/>
+  <circle cx="296" cy="229" r="7" fill="#272727"/>
+  <circle cx="344" cy="229" r="7" fill="#272727"/>
+  <path d="M311 250 Q320 260 329 250" fill="none" stroke="#272727" stroke-width="6" stroke-linecap="round"/>
+</svg>
