@@ -1,0 +1,24 @@
+/* Estilos principais do PetShop Pata & Cia */
+body { color: #243447; background: #fff; font-family: Arial, Helvetica, sans-serif; font-size: 16px; }
+.cabecalho, footer { color: #fff; background: #176b68; }
+.cabecalho h1 { margin: 0; font-size: 2rem; }
+.cabecalho p, footer p { margin: .3rem 0; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+nav a, footer a { color: #fff; font-weight: bold; }
+h2 { color: #176b68; font-weight: bold; }
+h3 { font-size: 1.2rem; }
+.secao-clara { background: #eef7f6; }
+.carousel { overflow: hidden; max-width: 850px; margin: 1.5rem auto 0; background: #dcefed; border-radius: .5rem; }
+.carousel-item img { height: 360px; padding: 2rem; object-fit: contain; }
+.carousel-caption { color: #fff; background: rgba(0, 0, 0, .7); border-radius: .4rem; }
+.card img { height: 190px; padding: 1rem; background: #f5f5f5; object-fit: contain; }
+.card strong { color: #176b68; }
+table caption { color: #243447; }
+table thead th { color: #fff; background: #176b68 !important; }
+form { max-width: 900px; padding: 1.5rem; background: #fff; border: 1px solid #b8cfcd; border-radius: .5rem; }
+fieldset { padding-bottom: 1.5rem; margin-bottom: 1.5rem; border-bottom: 1px solid #ccc; }
+legend { color: #176b68; font-size: 1.25rem; font-weight: bold; }
+input[type="radio"], input[type="checkbox"] { margin-right: .25rem; }
+input[type="radio"] + label, input[type="checkbox"] + label { margin-right: 1rem; }
+.mensagem { margin-top: 1rem; color: #176b68; font-weight: bold; }
+@media (max-width: 600px) { .carousel-item img { height: 280px; } form { padding: 1rem; } }
